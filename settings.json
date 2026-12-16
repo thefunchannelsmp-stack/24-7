@@ -5,7 +5,7 @@
     "password": "",
     "type": "offline"
   },
-  "server":Thefunchannel.aternos.me {
+  "server":{
     "ip": "Thefunchannel.aternos.me",
     "port": 19035,
     "version": "26.4",
