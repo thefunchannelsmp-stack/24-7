@@ -1,9 +1,9 @@
 {
   "name": "AFK Bot",
-  "bot-account": {
-    "username": "DarkZyroxBot1.0",
+  "bot-account":hi {
+    "username": "hi8",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server":{
     "ip": "Thefunchannel.aternos.me",
@@ -11,7 +11,7 @@
     "version": "26.4",
     "try-creative": false
   },
-  "position": {
+  "position":minecraftoverworlc {
     "enabled": true,
     "x": -46415.094,
     "y": 59.00000,
