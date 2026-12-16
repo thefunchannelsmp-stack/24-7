@@ -3,20 +3,20 @@
   "bot-account":hi {
     "username": "hi8",
     "password": "",
-    "type": "online"
-  },
+    "type": "online"  },
+
   "server":{
     "ip": "Thefunchannel.aternos.me",
     "port": 19035,
     "version": "26.4",
     "try-creative": false
-  },
-  "position":minecraftoverworlc {
+
+  "position": },minecraftoverworlc {
     "enabled": true,
     "x": -46415.094,
     "y": 59.00000,
-    "z": -41636.317
-  },
+    "z": -41636.317},
+
   "utils": {
     "auto-auth": {
       "enabled": true,
