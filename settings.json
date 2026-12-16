@@ -5,10 +5,10 @@
     "password": "",
     "type": "offline"
   },
-  "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
-    "version": "1.20.1",
+  "server":Thefunchannel.aternos.me {
+    "ip": "Thefunchannel.aternos.me",
+    "port": 19035,
+    "version": "26.4",
     "try-creative": false
   },
   "position": {
